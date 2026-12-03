@@ -2,7 +2,7 @@
 
 Polski · [English](README.en.md)
 
-Poczta jest zainstalowana i wdrożona. Nadzoruje skrzynki firmowe: pilnuje odbioru, wysyłki i tego, że połączenie jest szyfrowane. Nie czyta treści listów i nie pokazuje ich na stronie. Nie ma webmaila, więc nie ma też zrzutu samej poczty. Otwiera się ją w programie na telefonie albo na komputerze.
+Poczta jest zainstalowana i wdrożona. Nadzoruje skrzynki firmowe: pilnuje odbioru, wysyłki i tego, że połączenie jest szyfrowane. Nie czyta treści listów i nie pokazuje ich na stronie. Nie ma webmaila. Zdjęcie musiałoby być z programu pocztowego. Na tym komputerze nie ma takiego programu, więc sprawdzonego zrzutu skrzynki tu nie ma. Pocztę otwiera się na telefonie albo na komputerze, na którym skrzynka jest dodana.
 
 ## Co jest pod nadzorem
 

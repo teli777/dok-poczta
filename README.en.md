@@ -2,7 +2,7 @@
 
 English · [Polski](README.md)
 
-Mail is installed and in use. It supervises the company mailboxes: delivery, sending, and encrypted connections. It does not read the letters and it does not show them on a website. There is no webmail, so there is no screenshot of the mail itself. You open it in a mail app on a phone or a computer.
+Mail is installed and in use. It supervises the company mailboxes: delivery, sending, and encrypted connections. It does not read the letters and it does not show them on a website. There is no webmail. A picture would have to come from a mail app. This computer has no mail app, so there is no verified screenshot of a mailbox here. You open the mail on a phone or on a computer where the mailbox is already added.
 
 ## What is supervised
 
