@@ -1,6 +1,6 @@
 # Poczta w domenie
 
-Ta usługa nadzoruje skrzynki firmowe. Pilnuje odbioru, wysyłki i tego, że połączenie jest szyfrowane. Nie czyta treści listów i nie pokazuje ich na stronie. Nie ma webmaila. Pocztę otwiera się w programie na telefonie albo na komputerze.
+Poczta jest zainstalowana i wdrożona. Nadzoruje skrzynki firmowe: pilnuje odbioru, wysyłki i tego, że połączenie jest szyfrowane. Nie czyta treści listów i nie pokazuje ich na stronie. Nie ma webmaila. Pocztę otwiera się w programie na telefonie albo na komputerze.
 
 ## Co jest pod nadzorem
 
